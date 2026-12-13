@@ -1,0 +1,111 @@
+{
+  "id": "SOSTAV-004",
+  "slug": "boucle-and-cat",
+  "title": "Букле и кошка: красивый диван или плохая идея?",
+  "lead": "Почему при выборе обивки важно смотреть не только на мягкость и показатели истирания.",
+  "rubric": "materia",
+  "materials": [
+    "textile"
+  ],
+  "tags": [
+    "букле",
+    "обивка",
+    "кошка",
+    "интерьер"
+  ],
+  "author": "Редакция состав.",
+  "order": 4,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:39.996549+00:00",
+    "hash": "a01f00ae62aa54ca53da138ed4ecb6ffe1601f6884870d5f428768972dcd2172"
+  },
+  "cover": {
+    "image": "boucle.webp",
+    "alt": "Концептуальная редакционная фотография: Букле и кошка: красивый диван или плохая идея?",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Всё дело в петлях"
+    },
+    {
+      "type": "text",
+      "text": "Букле узнаётся по неровной, петлистой фактуре. Такая поверхность создаёт объём и делает свет на ткани особенно выразительным. Для дома с кошкой важен другой аспект: выступающая петля может зацепиться за коготь и вытянуться. Чем свободнее и доступнее элементы пряжи, тем больше потенциальных точек зацепа. При этом ткани, которые продаются под названием букле, отличаются по конструкции и плотности.",
+      "source_ids": [
+        "boucle",
+        "actsnag"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Что говорит тест на истирание"
+    },
+    {
+      "type": "text",
+      "text": "В описаниях мебельных тканей часто встречается показатель Martindale. Он характеризует сопротивление истиранию при заданных условиях испытания. Царапание когтями — другая нагрузка: здесь важны зацепы и вытягивание нитей. Association for Contract Textiles отдельно рассматривает физические свойства и истирание тканей, а также предупреждает, что высокий показатель истирания сам по себе не предсказывает срок службы. Поэтому даже внушительная цифра в каталоге не делает обивку устойчивой ко всем воздействиям.",
+      "source_ids": [
+        "actabr",
+        "actsnag",
+        "actperf"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Что проверить перед покупкой"
+    },
+    {
+      "type": "text",
+      "text": "Попросите образец ткани и рассмотрите его вблизи. Сравните размер петель и плотность поверхности с более гладким вариантом. Можно осторожно провести пальцем по образцу и оценить, насколько легко выделяются отдельные петли, не повреждая ткань. Уточните у продавца наличие испытаний на зацепы и правила эксплуатации с животными. Плотная ткань без крупных открытых петель может быть более разумным выбором, но универсальной защиты от когтей это не обещает.",
+      "source_ids": [
+        "actsnag",
+        "actperf"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "При выборе обивки для дома с животными смотрите на структуру ткани и характер нагрузки. Martindale — лишь часть информации."
+    }
+  ],
+  "sources": [
+    {
+      "id": "boucle",
+      "title": "Office québécois de la langue française — fil bouclé",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8876030/fil-boucle",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "actsnag",
+      "title": "Association for Contract Textiles — Physical Properties: Knit Fabrics, Indoor Use",
+      "url": "https://contracttextiles.org/performance-guidelines/physical-properties-knit-fabrics/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "actabr",
+      "title": "Association for Contract Textiles — Abrasion Disclaimer",
+      "url": "https://contracttextiles.org/performance-guidelines/abrasion-disclaimer/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "actperf",
+      "title": "Association for Contract Textiles — Performance Guidelines",
+      "url": "https://contracttextiles.org/performance-guidelines/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

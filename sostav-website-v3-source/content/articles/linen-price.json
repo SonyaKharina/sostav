@@ -1,0 +1,119 @@
+{
+  "id": "SOSTAV-006",
+  "slug": "linen-price",
+  "title": "Почему две льняные рубашки могут стоить в десять раз по-разному",
+  "lead": "Одинаковый состав не означает одинаковую ткань и одинаковую себестоимость.",
+  "rubric": "cennost",
+  "materials": [
+    "textile"
+  ],
+  "tags": [
+    "лён",
+    "цена",
+    "одежда",
+    "качество"
+  ],
+  "author": "Редакция состав.",
+  "order": 6,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:43.883940+00:00",
+    "hash": "07aa14f2510c32f2a09b2528f36d787b7a25b39f7473c9806f7df58a6a5ad94d"
+  },
+  "cover": {
+    "image": "linen.webp",
+    "alt": "Концептуальная редакционная фотография: Почему две льняные рубашки могут стоить в десять раз по-разному",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Волокно и полотно"
+    },
+    {
+      "type": "text",
+      "text": "Представим две рубашки с маркировкой «100% лён», одна из которых стоит условно в десять раз дороже другой. Эта разница не объясняется одной этикеткой. Льняное волокно проходит несколько этапов обработки, затем из него прядут нить, создают ткань и выполняют отделку. Alliance for European Flax-Linen & Hemp описывает эту производственную цепочку, включая способы подготовки волокна и прядения. Различия в пряже, переплетении и отделке способны изменить вес, мягкость и внешний вид полотна.",
+      "source_ids": [
+        "linen",
+        "linenchain"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "linen-detail.webp",
+      "alt": "Концептуальная макросъёмка материала",
+      "caption": "Концептуальная визуализация материала",
+      "origin": "generated",
+      "purpose": "Иллюстрация, не документальное свидетельство"
+    },
+    {
+      "type": "heading",
+      "text": "От ткани к рубашке"
+    },
+    {
+      "type": "text",
+      "text": "Стоимость ткани — часть стоимости готовой одежды. К ней добавляются раскрой, пошив, обработка швов, пуговицы и другие комплектующие, контроль качества, упаковка и производственные расходы. Розничная цена также включает коммерческие расходы и наценки. Поэтому две внешне похожие рубашки могут иметь разные затраты, даже если на этикетках указан одинаковый состав.",
+      "source_ids": [
+        "cost",
+        "linenchain"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Что стоит сравнивать"
+    },
+    {
+      "type": "text",
+      "text": "Посмотрите на ткань вблизи и на просвет, оцените её плотность и равномерность, качество обработки воротника, швов и петель. Уточните, раскрывает ли бренд происхождение ткани и особенности производства. Более высокая цена может быть связана с качеством изготовления, но также с дизайном, тиражом и позиционированием. Без сопоставимых данных о конкретных изделиях невозможно определить, какая часть разницы приходится на материал. Десятикратный разрыв здесь — иллюстративный сценарий, а не результат ценового исследования.",
+      "source_ids": [
+        "linen",
+        "cost",
+        "uga"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Состав отвечает на вопрос «из чего?». Цена отражает всю цепочку создания и продажи вещи; её нельзя напрямую перевести в срок службы."
+    }
+  ],
+  "sources": [
+    {
+      "id": "linen",
+      "title": "Alliance for European Flax-Linen & Hemp — Flax growing and expertise",
+      "url": "https://allianceflaxlinenhemp.eu/en/flax-growing-expertise",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "linenchain",
+      "title": "Alliance for European Flax-Linen & Hemp — Directory of certified companies",
+      "url": "https://allianceflaxlinenhemp.eu/en/directory-certified-companies",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "cost",
+      "title": "INFLIBNET — Fashion designing and apparel industry: Costing",
+      "url": "https://ebooks.inflibnet.ac.in/hsp07/chapter/costing/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "uga",
+      "title": "University of Georgia Extension — Understand Your Fibers",
+      "url": "https://site.extension.uga.edu/textiles/textile-basics/understand-your-fibers/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

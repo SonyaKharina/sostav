@@ -1,0 +1,119 @@
+{
+  "id": "SOSTAV-005",
+  "slug": "silver-or-steel",
+  "title": "Серебро или сталь для украшения, которое вы не снимаете?",
+  "lead": "Два материала, две модели использования и разные требования к уходу.",
+  "rubric": "para",
+  "materials": [
+    "metal"
+  ],
+  "tags": [
+    "серебро",
+    "сталь",
+    "украшения",
+    "уход"
+  ],
+  "author": "Редакция состав.",
+  "order": 5,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:45.724142+00:00",
+    "hash": "a3ac4df380fc151aa23ae41e5bd8fe1035baf1ceab3e19e60717d6a17f9e387e"
+  },
+  "cover": {
+    "image": "silver-steel.webp",
+    "alt": "Концептуальная редакционная фотография: Серебро или сталь для украшения, которое вы не снимаете?",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Серебро 925"
+    },
+    {
+      "type": "text",
+      "text": "Число 925 указывает на содержание серебра в сплаве: 925 частей из тысячи, или 92,5%. Остальную часть составляют другие металлы. Серебряные украшения могут темнеть при контакте с серосодержащими веществами в окружающей среде. На гладком кольце со временем становятся заметны и следы механического контакта. При правильном уходе поверхность часто можно очистить, но способ зависит от покрытия и конструкции.",
+      "source_ids": [
+        "silver925",
+        "silvertarnish",
+        "silvercare"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Нержавеющая сталь"
+    },
+    {
+      "type": "text",
+      "text": "Сталь сопротивляется коррозии благодаря тонкому защитному слою, который формируется на её поверхности при участии хрома. Это объясняет, почему нержавеющие сплавы удобны для изделий с частым контактом с окружающей средой. Но существует множество марок стали с разным составом. Даже нержавеющая сталь не гарантирует устойчивости ко всем химическим веществам и условиям. Отдельно стоит учитывать декоративное покрытие: оно может вести себя иначе, чем основа.",
+      "source_ids": [
+        "steel",
+        "steelgrades"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Как выбрать"
+    },
+    {
+      "type": "text",
+      "text": "Если кольцо часто контактирует с водой и хочется минимизировать уход за поверхностью, непокрытая нержавеющая сталь подходящей марки может оказаться практичным вариантом. Если важна ценность драгоценного металла и возможность профессионального восстановления, стоит рассмотреть серебро. В любом случае уточните состав сплава, покрытие, наличие камней и требования к уходу. При чувствительности к металлам особенно важно знать состав конкретного изделия, а не только его торговое название.",
+      "source_ids": [
+        "silvercare",
+        "steelgrades"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Для постоянной носки важны конкретный сплав, покрытие, условия эксплуатации и личные предпочтения. Ни одно название материала не заменяет эти сведения."
+    }
+  ],
+  "sources": [
+    {
+      "id": "silver925",
+      "title": "Edinburgh Assay Office — Hallmarking Convention",
+      "url": "https://www.edinburghassayoffice.co.uk/hallmarking-convention",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "silvertarnish",
+      "title": "Canadian Conservation Institute — Understanding how silver objects tarnish",
+      "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "silvercare",
+      "title": "Canadian Conservation Institute — Silver: Care and Tarnish Removal",
+      "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-silver.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "steel",
+      "title": "worldstainless — Corrosion properties",
+      "url": "https://worldstainless.org/about-stainless/properties/corrosion-properties/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "steelgrades",
+      "title": "worldstainless — Stainless Steel Standards",
+      "url": "https://worldstainless.org/about-stainless/properties/stainless-steel-standards/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

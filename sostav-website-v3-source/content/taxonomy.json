@@ -1,0 +1,72 @@
+{
+  "rubrics": [
+    {
+      "id": "materia",
+      "name": "материя.",
+      "description": "Один материал под увеличением."
+    },
+    {
+      "id": "formula",
+      "name": "формула.",
+      "description": "Что меняет каждый компонент состава."
+    },
+    {
+      "id": "para",
+      "name": "пара.",
+      "description": "Разные материалы для одной задачи."
+    },
+    {
+      "id": "sled",
+      "name": "след.",
+      "description": "Как вещи меняются со временем."
+    },
+    {
+      "id": "cennost",
+      "name": "ценность.",
+      "description": "Из чего складывается стоимость."
+    },
+    {
+      "id": "resurs",
+      "name": "ресурс.",
+      "description": "Уход, восстановление и срок жизни."
+    }
+  ],
+  "materials": [
+    {
+      "id": "textile",
+      "name": "Текстиль",
+      "description": "Волокна, ткани, пряжа и их сочетания.",
+      "image": "cashmere-macro.webp"
+    },
+    {
+      "id": "leather",
+      "name": "Кожа",
+      "description": "Поверхность, отделка и следы использования.",
+      "image": "leather.webp"
+    },
+    {
+      "id": "wood",
+      "name": "Дерево",
+      "description": "Массив, шпон и древесные плиты.",
+      "image": "wood-detail.webp"
+    },
+    {
+      "id": "metal",
+      "name": "Металлы",
+      "description": "Сплавы, покрытия и свойства поверхности.",
+      "image": "silver-steel.webp"
+    },
+    {
+      "id": "stone",
+      "name": "Камень",
+      "description": "Природные и искусственные каменные материалы.",
+      "image": "stone.webp"
+    },
+    {
+      "id": "glass-ceramic",
+      "name": "Стекло и керамика",
+      "description": "Прозрачность, глазури и керамические изделия.",
+      "image": "glass.webp"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "SOSTAV-009",
+  "slug": "wood-or-veneer",
+  "title": "Массив или шпон: в чём реальная разница?",
+  "lead": "Похожие поверхности могут скрывать разные конструкции и возможности восстановления.",
+  "rubric": "para",
+  "materials": [
+    "wood"
+  ],
+  "tags": [
+    "дерево",
+    "массив",
+    "шпон",
+    "интерьер"
+  ],
+  "author": "Редакция состав.",
+  "order": 9,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:47.649111+00:00",
+    "hash": "f454949714f661d12f09c3ec79c8009bb8f4f4ea7389e5cba640d6f471449618"
+  },
+  "cover": {
+    "image": "wood.webp",
+    "alt": "Концептуальная редакционная фотография: Массив или шпон: в чём реальная разница?",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Две конструкции"
+    },
+    {
+      "type": "text",
+      "text": "С лицевой стороны массив ореха и шпонированная панель могут выглядеть почти одинаково: в обоих случаях перед нами может быть настоящая древесина. Отличие скрывается в устройстве элемента. Массив состоит из древесины по всей толщине соответствующей детали, а шпон представляет собой тонкий слой древесины, закреплённый на основе, например фанере или МДФ. Качество основы, клеевого соединения и отделки влияет на свойства всей панели.",
+      "source_ids": [
+        "woodcomposites",
+        "veneer"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "wood-detail.webp",
+      "alt": "Концептуальная макросъёмка материала",
+      "caption": "Концептуальная визуализация материала",
+      "origin": "generated",
+      "purpose": "Иллюстрация, не документальное свидетельство"
+    },
+    {
+      "type": "heading",
+      "text": "Как ведёт себя изделие"
+    },
+    {
+      "type": "text",
+      "text": "Древесина меняет размеры при изменении влажности. Поэтому массивная столешница требует продуманной конструкции, позволяющей ей реагировать на окружающие условия. Шпон на правильно подобранной стабильной основе может быть удобен для больших плоских поверхностей, сложных форм и экономного использования ценных пород. Но само слово «шпон» ничего не говорит о качестве основы или клеевого соединения.",
+      "source_ids": [
+        "woodmoist",
+        "woodcomposites",
+        "veneer"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Ремонт и выбор"
+    },
+    {
+      "type": "text",
+      "text": "Массивная деталь нередко даёт больше возможностей для повторной обработки поверхности. У шпонированной детали возможности шлифовки ограничены толщиной лицевого слоя: при чрезмерной обработке можно открыть основу. Перед покупкой мебели уточните, из чего изготовлены основные элементы, какая используется отделка и возможен ли ремонт. Внешне одинаковые предметы могут быть рассчитаны на разные условия эксплуатации.",
+      "source_ids": [
+        "veneerrepair",
+        "woodmoist"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Массив и шпон — разные способы использовать древесину. Сравнивайте конструкцию, условия эксплуатации и возможности ремонта конкретной вещи."
+    }
+  ],
+  "sources": [
+    {
+      "id": "woodcomposites",
+      "title": "USDA Forest Products Laboratory — Wood-based composites and panel products",
+      "url": "https://research.fs.usda.gov/treesearch/7157",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "veneer",
+      "title": "WOOD Magazine — Start Veneering Now",
+      "url": "https://www.woodmagazine.com/woodworking-how-to/veneer-inlay/start-veneering-now",
+      "kind": "secondary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "woodmoist",
+      "title": "USDA Forest Products Laboratory — Wood Handbook, chapter 13: Drying and control of moisture content and dimensional changes",
+      "url": "https://research.fs.usda.gov/treesearch/62261",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "veneerrepair",
+      "title": "WOOD Magazine — Hide a Sanded-Through Spot",
+      "url": "https://www.woodmagazine.com/woodworking-tips/techniques/finishing/spot-removal1",
+      "kind": "secondary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

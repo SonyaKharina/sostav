@@ -1,0 +1,118 @@
+{
+  "id": "SOSTAV-002",
+  "slug": "wool-blend",
+  "title": "70% шерсти, 20% полиамида, 10% кашемира: зачем они вместе",
+  "lead": "Разбираем, какую задачу может решать каждый компонент шерстяной смеси.",
+  "rubric": "formula",
+  "materials": [
+    "textile"
+  ],
+  "tags": [
+    "шерсть",
+    "полиамид",
+    "кашемир",
+    "одежда"
+  ],
+  "author": "Редакция состав.",
+  "order": 2,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:48.836358+00:00",
+    "hash": "0b5f2651a3e23bc0eb30dc4d0e2af8b8484cd2435c6166e325b51e0153099f79"
+  },
+  "cover": {
+    "image": "blend.webp",
+    "alt": "Концептуальная редакционная фотография: 70% шерсти, 20% полиамида, 10% кашемира: зачем они вместе",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "70% — шерсть"
+    },
+    {
+      "type": "text",
+      "text": "Шерсть составляет основу этой условной смеси. Её волокна обладают естественной извитостью, способны удерживать воздух и поглощать водяной пар. В одежде эти свойства помогают создавать теплоизоляцию и управлять влагой. Но одинаковый процент шерсти в двух пальто не означает одинаковое тепло: имеют значение толщина полотна, плотность, подкладка и конструкция изделия.",
+      "source_ids": [
+        "wool",
+        "uga"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "wool.webp",
+      "alt": "Концептуальная макросъёмка материала",
+      "caption": "Концептуальная визуализация материала",
+      "origin": "generated",
+      "purpose": "Иллюстрация, не документальное свидетельство"
+    },
+    {
+      "type": "heading",
+      "text": "20% — полиамид"
+    },
+    {
+      "type": "text",
+      "text": "Полиамид известен прочностью и хорошим сопротивлением истиранию. В шерстяной смеси он может выполнять роль укрепляющего компонента, особенно там, где ткань постоянно испытывает трение: например, в носках или на локтях свитера. Однако по одной цифре на этикетке невозможно определить, насколько удачно реализована эта задача. Важны способ соединения волокон и устройство пряжи.",
+      "source_ids": [
+        "uga",
+        "wool"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "10% — кашемир"
+    },
+    {
+      "type": "text",
+      "text": "Кашемир вводят в смесь в том числе ради мягкости и тактильных качеств. Даже небольшая доля способна изменить ощущение ткани, хотя эффект зависит от характеристик волокна и технологии. Исследования шерстяно-кашемирового трикотажа показывают, что соотношение компонентов и структура полотна влияют на внешний вид, пиллинг и изменение размеров после ухода. Указанная формула — пример возможного состава, а не результат испытания конкретной ткани.",
+      "source_ids": [
+        "ftc",
+        "cashstudy"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Смесь может быть продуманным инженерным решением. Оценивать её стоит по назначению изделия и тому, какую функцию выполняет каждый компонент."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wool",
+      "title": "Woolmark — What is the wool fibre?",
+      "url": "https://www.woolmark.com/fibre/what-is-the-wool-fibre/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "uga",
+      "title": "University of Georgia Extension — Understand Your Fibers",
+      "url": "https://site.extension.uga.edu/textiles/textile-basics/understand-your-fibers/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "ftc",
+      "title": "Federal Trade Commission — Cachet of Cashmere",
+      "url": "https://www.ftc.gov/business-guidance/resources/cachet-cashmere-complying-wool-products-labeling-act",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "cashstudy",
+      "title": "Wear Attributes of Cashmere Single Jersey Knitted Fabrics Blended with High and Low Crimp Superfine Merino Wool — аннотация исследования",
+      "url": "https://journals.sagepub.com/doi/10.1177/0040517509103948",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "SOSTAV-008",
+  "slug": "silver-care",
+  "title": "Почему серебро темнеет и как за ним ухаживать",
+  "lead": "Потемнение поверхности не всегда требует немедленной полировки.",
+  "rubric": "resurs",
+  "materials": [
+    "metal"
+  ],
+  "tags": [
+    "серебро",
+    "потемнение",
+    "украшения",
+    "уход"
+  ],
+  "author": "Редакция состав.",
+  "order": 8,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:44.784817+00:00",
+    "hash": "25c1a5c22721494abd10f93233f4ef109f3dd1108ec400ebbc0a7c6457481270"
+  },
+  "cover": {
+    "image": "silver.webp",
+    "alt": "Концептуальная редакционная фотография: Почему серебро темнеет и как за ним ухаживать",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Почему меняется цвет"
+    },
+    {
+      "type": "text",
+      "text": "Серебряное кольцо может постепенно потерять привычный блеск даже тогда, когда лежит в шкатулке. При взаимодействии с серосодержащими газами окружающей среды на серебре образуется поверхностный слой, в том числе сульфид серебра. Скорость процесса зависит от окружающих условий. По мере изменения слоя на поверхности могут появляться разные оттенки, а затем характерное тёмное потемнение. Это не обязательно означает потерю прочности изделия.",
+      "source_ids": [
+        "silvertarnish",
+        "metalscci"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Нужно ли полировать"
+    },
+    {
+      "type": "text",
+      "text": "Желание сразу вернуть зеркальный блеск понятно. Но при абразивной полировке удаляется часть самого металла, а не только продукты потемнения. Особенно заметны последствия частого ухода на тонких покрытиях и изделиях со сложным рельефом. У украшений с намеренно чернёной отделкой очистка может изменить задуманный контраст. Поэтому важно определить, какая поверхность была у изделия изначально.",
+      "source_ids": [
+        "silvercare",
+        "metalscci"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Как действовать"
+    },
+    {
+      "type": "text",
+      "text": "Храните украшение в сухом месте, защищённом от загрязнений и контакта с материалами, способными ускорить потемнение. Уточните инструкцию изготовителя перед применением очищающих средств. Если на украшении есть камни, клеевые соединения, покрытие или декоративное чернение, не переносите автоматически рекомендации для простого серебряного предмета. При сильном потемнении или неясной конструкции лучше обратиться к ювелиру.",
+      "source_ids": [
+        "silvercare",
+        "silvertarnish",
+        "metalscci"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Поверхностное потемнение серебра не требует немедленной агрессивной очистки. Способ ухода должен учитывать конструкцию и отделку конкретного изделия."
+    }
+  ],
+  "sources": [
+    {
+      "id": "silvertarnish",
+      "title": "Canadian Conservation Institute — Understanding how silver objects tarnish",
+      "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "metalscci",
+      "title": "Canadian Conservation Institute — Caring for metal objects",
+      "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "silvercare",
+      "title": "Canadian Conservation Institute — Silver: Care and Tarnish Removal",
+      "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-silver.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

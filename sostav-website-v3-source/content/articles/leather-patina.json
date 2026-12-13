@@ -1,0 +1,112 @@
+{
+  "id": "SOSTAV-003",
+  "slug": "leather-patina",
+  "title": "Кожа через пять лет: патина или повреждение?",
+  "lead": "Где проходит граница между изменением характера поверхности и разрушением материала.",
+  "rubric": "sled",
+  "materials": [
+    "leather"
+  ],
+  "tags": [
+    "кожа",
+    "патина",
+    "старение",
+    "интерьер"
+  ],
+  "author": "Редакция состав.",
+  "order": 3,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:42.982766+00:00",
+    "hash": "101f9e8898ce30b35344de8992b4908dc6e8faf31fdaa47d19fbca503a34db08"
+  },
+  "cover": {
+    "image": "leather.webp",
+    "alt": "Концептуальная редакционная фотография: Кожа через пять лет: патина или повреждение?",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Поверхность имеет значение"
+    },
+    {
+      "type": "text",
+      "text": "У кожаного кресла есть не только цвет и форма, но и способ отделки. Анилиновая кожа сохраняет выраженный природный рисунок и обычно имеет менее заметную защитную отделку. Полуанилиновая дополнительно защищена тонким пигментным слоем; у пигментированной кожи покрытие заметнее и обычно лучше защищает от загрязнений. Поэтому ожидать одинаковых изменений от разных видов кожи не стоит.",
+      "source_ids": [
+        "leatherfira",
+        "leathercarl",
+        "leatheralt"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Следы повседневности"
+    },
+    {
+      "type": "text",
+      "text": "На участках регулярного контакта могут появиться мягкий блеск, заломы и локальные изменения оттенка. Такие следы способны стать частью патины, особенно на коже с открытой поверхностью. Однако пятно от переноса красителя с одежды или выраженное выцветание под солнцем нельзя автоматически считать красивым старением. При оценке важно различать эстетический характер изменения и его причину.",
+      "source_ids": [
+        "leathercarl",
+        "leathercci"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Когда стоит обратить внимание"
+    },
+    {
+      "type": "text",
+      "text": "Глубокие трещины, отслаивание отделки, разрывы или потеря гибкости требуют внимания. Проверьте, остаётся ли кожа целой, меняется ли её состояние при обычном сгибании и соответствует ли вид поверхности выбранному типу отделки. Если покрытие разрушается, дополнительная полировка или универсальное средство могут оказаться неподходящими. Начните с инструкции изготовителя, а при серьёзном повреждении обратитесь к специалисту по ремонту кожи.",
+      "source_ids": [
+        "leathercci",
+        "leatherfira",
+        "leathercarl"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Патина описывает приобретённый характер поверхности. Повреждение может затрагивать её целостность и способность служить дальше."
+    }
+  ],
+  "sources": [
+    {
+      "id": "leatherfira",
+      "title": "Furniture Industry Research Association — Leather types, characteristics and maintenance",
+      "url": "https://www.fira.co.uk/technical-information/information/leather-types-characteristics-and-maintenance",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "leathercarl",
+      "title": "Carl Hansen & Søn — Leather: Maintenance & Care",
+      "url": "https://www.carlhansen.com/en/en/maintenance/leather",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "leatheralt",
+      "title": "Altfield — About Leather",
+      "url": "https://www.altfield.com/technical-information/about-leather/",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "leathercci",
+      "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+      "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "SOSTAV-001",
+  "slug": "cashmere-quality",
+  "title": "Почему 100% кашемир ещё ничего не говорит о качестве",
+  "lead": "Что скрывается за одной строкой на этикетке и почему мягкость — только часть истории.",
+  "rubric": "cennost",
+  "materials": [
+    "textile"
+  ],
+  "tags": [
+    "кашемир",
+    "шерсть",
+    "качество",
+    "одежда"
+  ],
+  "author": "Редакция состав.",
+  "order": 1,
+  "featured": true,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:40.861599+00:00",
+    "hash": "089d1c204116785eaf734a4cd4d2062108597ccbf4f5ff5ef9db820b9d108f16"
+  },
+  "cover": {
+    "image": "cashmere.webp",
+    "alt": "Концептуальная редакционная фотография: Почему 100% кашемир ещё ничего не говорит о качестве",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Что говорит этикетка"
+    },
+    {
+      "type": "text",
+      "text": "Два одинаково мягких свитера могут иметь одинаковый состав и совершенно разные свойства. Надпись «100% кашемир» сообщает, из какого волокна сделано полотно. Она не раскрывает его длину, характеристики пряжи и способ вязки. Например, американские правила маркировки FTC ограничивают средний диаметр кашемирового волокна 19 микронами. Даже внутри этой категории возможны разные характеристики сырья.",
+      "source_ids": [
+        "ftc"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "cashmere-macro.webp",
+      "alt": "Концептуальная макросъёмка материала",
+      "caption": "Концептуальная визуализация материала",
+      "origin": "generated",
+      "purpose": "Иллюстрация, не документальное свидетельство"
+    },
+    {
+      "type": "heading",
+      "text": "От волокна к изделию"
+    },
+    {
+      "type": "text",
+      "text": "Тонкость волокна влияет на ощущение мягкости, а длина, крутка пряжи и структура вязки — на поведение полотна. В исследовании кашемирового трикотажа авторы отдельно рассматривали длину волокна, плотность вязки и крутку пряжи как факторы образования катышков. Поэтому пушистость нового свитера сама по себе мало говорит о том, каким он станет после нескольких сезонов. Катышки возникают при трении: волокна выходят на поверхность и спутываются. Даже качественный трикотаж может с ними столкнуться.",
+      "source_ids": [
+        "cashpill",
+        "cashstudy",
+        "pilling"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Что можно оценить при выборе"
+    },
+    {
+      "type": "text",
+      "text": "Рассмотрите полотно при хорошем освещении: равномерно ли оно связано, аккуратно ли соединены детали, нет ли случайных вытянутых петель. Слегка растяните участок без усилия и посмотрите, как он возвращается к исходной форме. Уточните требования к уходу и, если производитель раскрывает такие сведения, характеристики пряжи. Эти наблюдения помогают сравнить изделия, хотя не заменяют лабораторную оценку волокна.",
+      "source_ids": [
+        "cashstudy",
+        "pilling"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Этикетка сообщает состав. Качество раскрывается в характеристиках волокна, пряжи и конструкции готовой вещи."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ftc",
+      "title": "Federal Trade Commission — Cachet of Cashmere",
+      "url": "https://www.ftc.gov/business-guidance/resources/cachet-cashmere-complying-wool-products-labeling-act",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "cashpill",
+      "title": "Analysis on the pilling factors of cashmere knitted fabric — аннотация исследования",
+      "url": "https://www.researchgate.net/publication/248145911_Analysis_on_the_pilling_factors_of_cashmere_knitted_fabric",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "cashstudy",
+      "title": "Wear Attributes of Cashmere Single Jersey Knitted Fabrics Blended with High and Low Crimp Superfine Merino Wool — аннотация исследования",
+      "url": "https://journals.sagepub.com/doi/10.1177/0040517509103948",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "pilling",
+      "title": "Woolmark — What is pilling?",
+      "url": "https://www.woolmark.com/care/pilling/",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}

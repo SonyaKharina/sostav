@@ -1,0 +1,120 @@
+{
+  "id": "SOSTAV-010",
+  "slug": "leather-over-time",
+  "title": "Как меняется поверхность кожи со временем",
+  "lead": "От новой поверхности к следам использования: что можно наблюдать и чего нельзя предсказать заранее.",
+  "rubric": "sled",
+  "materials": [
+    "leather"
+  ],
+  "tags": [
+    "кожа",
+    "старение",
+    "патина",
+    "мебель"
+  ],
+  "author": "Редакция состав.",
+  "order": 10,
+  "featured": false,
+  "status": "approved",
+  "version": 2,
+  "scheduled_at": null,
+  "published_at": null,
+  "approval": {
+    "editor": "Главный редактор состав.",
+    "at": "2026-12-13T10:35:41.791842+00:00",
+    "hash": "5692d5ad28462889ec8e5d28ff4867a2df8e11a357889ec9457b5af6f3840959"
+  },
+  "cover": {
+    "image": "leather-life.webp",
+    "alt": "Концептуальная редакционная фотография: Как меняется поверхность кожи со временем",
+    "origin": "generated",
+    "purpose": "Редакционная иллюстрация, не документальное свидетельство"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Новая вещь"
+    },
+    {
+      "type": "text",
+      "text": "В момент покупки кожаное изделие уже имеет собственный рисунок. На коже с менее закрытой отделкой могут быть заметны природная зернистость, различия оттенков и следы, характерные для конкретной шкуры. Более выраженная пигментная отделка часто делает поверхность визуально однороднее. Именно исходное состояние полезно зафиксировать, если хочется наблюдать дальнейшие изменения.",
+      "source_ids": [
+        "leathercarl",
+        "leatherfira"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "leather.webp",
+      "alt": "Концептуальная макросъёмка материала",
+      "caption": "Концептуальная визуализация материала",
+      "origin": "generated",
+      "purpose": "Иллюстрация, не документальное свидетельство"
+    },
+    {
+      "type": "heading",
+      "text": "Следы контакта"
+    },
+    {
+      "type": "text",
+      "text": "Постепенно зоны частого использования начинают отличаться от остальных. На ручке сумки или подлокотнике кресла поверхность может становиться более гладкой и блестящей, а сгибы — заметнее. Участки, на которые попадает свет, могут менять цвет иначе, чем защищённые зоны. Эти изменения необязательно происходят равномерно: у каждого изделия формируется своя история контакта с человеком и окружающей средой.",
+      "source_ids": [
+        "leathercarl",
+        "leatheralt",
+        "leathercci"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Почему нет универсального срока"
+    },
+    {
+      "type": "text",
+      "text": "Изображения новой кожи, условно через год и через пять лет помогают представить возможное направление изменений. Но одинаковый календарный возраст не означает одинакового состояния. Тип отделки, освещение, влажность, интенсивность использования и уход могут существенно изменить ход старения. Для собственного наблюдения полезно фотографировать один участок при одинаковом освещении и отмечать, как вещь используется. Такие наблюдения позволяют сравнивать именно свой предмет, а не абстрактный прогноз. Изображения в этой статье — концептуальные ИИ-иллюстрации, а не фотографии одного образца в разные годы.",
+      "source_ids": [
+        "leathercci",
+        "leathercarl",
+        "leatherfira"
+      ]
+    },
+    {
+      "type": "takeaway",
+      "text": "Время оставляет на коже следы конкретного использования. Условные этапы старения помогают наблюдать изменения, но не предсказывают их точный срок."
+    }
+  ],
+  "sources": [
+    {
+      "id": "leathercarl",
+      "title": "Carl Hansen & Søn — Leather: Maintenance & Care",
+      "url": "https://www.carlhansen.com/en/en/maintenance/leather",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "leatherfira",
+      "title": "Furniture Industry Research Association — Leather types, characteristics and maintenance",
+      "url": "https://www.fira.co.uk/technical-information/information/leather-types-characteristics-and-maintenance",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "leatheralt",
+      "title": "Altfield — About Leather",
+      "url": "https://www.altfield.com/technical-information/about-leather/",
+      "kind": "primary",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    },
+    {
+      "id": "leathercci",
+      "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+      "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html",
+      "kind": "authoritative",
+      "accessed_at": "2026-12-12",
+      "verified": true
+    }
+  ]
+}
