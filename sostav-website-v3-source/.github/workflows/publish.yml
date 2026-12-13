@@ -1,0 +1,56 @@
+name: Publish approved media
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 9 * * 5'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate and build approved content
+        working-directory: sostav-website-v3-source
+        run: python automation/build.py --release
+
+      - name: Prevent empty first launch
+        working-directory: sostav-website-v3-source
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          assert len(list(Path('dist/articles').glob('*.html'))) >= 10
+          PY
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: sostav-website-v3-source/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy approved site
+        id: deployment
+        uses: actions/deploy-pages@v4
