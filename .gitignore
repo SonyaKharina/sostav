@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-preview/
-dist/
-.env
-.env.*
-!.env.example
